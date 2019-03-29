@@ -16,4 +16,4 @@ HelpMeTalk asks for CAMERA permissions is for using the camera to take photos an
 
 **Contact Us**
 
-If you have any questions regarding privacy while using the Apps, please contact us via email at shinten80@gmail.com.
+If you have any questions regarding privacy while using the Apps, please contact us via email at hycsapp@gmail.com

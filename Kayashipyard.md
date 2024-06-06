@@ -3,9 +3,7 @@ Privacy Policy
 No personal information will be collected when you are using this app, except for login user data as outlined below.
 
 Collection of Login User Data
-
 This app collects the following login user data:
-
 Username,
 Password (encrypted),
 Login timestamps.

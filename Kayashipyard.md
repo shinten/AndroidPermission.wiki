@@ -6,9 +6,9 @@ Collection of Login User Data
 
 This app collects the following login user data:
 
-Username
-Password (encrypted)
-Login timestamps
+Username,
+Password (encrypted),
+Login timestamps.
 This information is used solely for authentication purposes and to improve user experience. We do not share this information with any third parties.
 
 Enforcement

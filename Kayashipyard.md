@@ -19,7 +19,7 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 
 About our permissions
 
-HelpMeTalk asks for CAMERA permissions to use the camera to take photos and record videos. HelpMeTalk uses the RECORD_AUDIO permissions to record voice for the talking feature of this app.
+Kaya Shipyard asks for CAMERA permissions to use the camera to take photos and upload to system.
 
 Contact Us
 
